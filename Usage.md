@@ -34,7 +34,7 @@ By default, the plugin configures the application for using  ${project.groupId}.
 The plugin creates a start script that executes the java command in the following way:
 
 ```
-java $JAVA_OPTS libs/{project.build.finalName}.jar $JAVA_ARGS
+java $JAVA_OPTS -jar libs/{project.build.finalName}.jar $JAVA_ARGS
 ```
 
 It uses environmental variables so it can be configured after the application is distributed, but both variables can also be configured at build time (see Configuration section).
