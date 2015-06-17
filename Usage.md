@@ -83,6 +83,7 @@ Here is an XML example using all the possible properties at the same time (not r
        </start>
        <includes>
           <folder>src/main/resources/conf</folder>
+          <folder>src/main/resources/docs</folder>
        </includes>
        <jar>
          <excludes>/conf/, /docs/</excludes>
