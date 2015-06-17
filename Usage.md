@@ -27,7 +27,7 @@ The packaged application has the following layout:
 
 ### The main class
 
-By default, the plugin configures the application for using  ${project.groupId}.start.Start as the main class. If that class exist, then the start script can be executed and the application will start. Otherwise, the main class must be explicitly configured (see Configuration section)
+By default, the plugin configures the application for using  ${project.groupId}.start.Start as the main class. If that class exists, then the start script can be executed and the application will start. Otherwise, the main class must be explicitly configured (see Configuration section)
 
 ### The start script
 
@@ -41,7 +41,7 @@ It uses environmental variables so it can be configured after the application is
 
 ### The bin folder
 
-If the project has a bin folder under src/main/resource, all its content will be included in the artifact bin folder. It is suppose to hold any script, besides the start, that needs to be distributed with the application.
+If the project has a bin folder under src/main/resource, all its content will be included in the final artifact bin folder. It is suppose to hold any script, besides the start, that needs to be distributed with the application.
 
 ### Configuration
 
