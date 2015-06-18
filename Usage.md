@@ -41,7 +41,7 @@ It uses environmental variables so it can be configured after the application is
 
 ### The bin folder
 
-If the project has a bin folder under src/main/resource, all its content will be included in the final artifact bin folder. It is suppose to hold any script, besides the start, that needs to be distributed with the application.
+If the project has a bin folder under src/main/resources, all its content will be included in the final artifact bin folder. It is suppose to hold any script, besides the start, that needs to be distributed with the application.
 
 ### Configuration
 
