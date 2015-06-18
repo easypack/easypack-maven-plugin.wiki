@@ -16,7 +16,7 @@ In phase _package_ one of the following goal is executed:
 
 ###The project's jar
 
-When packaging with EasyPack, a jar with the project sources is created and used in the start script. This jar, like the dependencies, is put in the bin folder. The main class and all dependencies are configured in the jar's MANIFEST.MF file. As this jar is not the project's final artifact, it won't be deployed in the Maven repository.
+When packaging with EasyPack, a jar with the project sources is created and used in the start script. This jar, like the dependencies, is put in the lib folder. The main class and all dependencies are configured in the jar's MANIFEST.MF file. As this jar is not the project's final artifact, it won't be deployed in the Maven repository.
 
 
 ###The start script
