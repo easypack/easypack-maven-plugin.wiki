@@ -52,10 +52,10 @@ opts          | Java Virtual Machine options (-Xmx, -Xms, etc,) and System prope
 args | Arguments passed to the main method.  
 platforms | Comma separated list of platforms the start script must be created for. Possible values: _linux_, _windows_. Default: _linux_
 echo | Which part of the start script is 'echoed' when executed. Possible values: _all_ (echoes the whole script) or _java_ (echoes only the java line). Default: no echo is perfomed.
-mainClass| The application main class. Default value: ${project.groupId}.start.Start
+mainClass| The application main class. Default: ${project.groupId}.start.Start
 includes | A list of files or folders to be included in the final artifact, at the application root folder.
-start.linux | Name of the script to be executed before the start script for linux platform. It is merged in the final start sript. Default value: src/main/resources/bin/start-linux 
-start.windows | Name of the script to be executed before the start script for Windows platform. It is merged in the final start sript. Default value: src/main/resources/bin/start-windows
+start.linux | Name of the script to be executed before the start script for linux platform. It is merged in the final start script. Default: src/main/resources/bin/start-linux 
+start.windows | Name of the script to be executed before the start script for Windows platform. It is merged in the final start script. Default: src/main/resources/bin/start-windows
 jar.includes | Files or folders to be included in the project jar.
 jar.excludes | Files or folder to be excluded from the project jar.
 
