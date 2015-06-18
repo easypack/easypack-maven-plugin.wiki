@@ -1,0 +1,1 @@
+##How EasyPack Maven plugin works
