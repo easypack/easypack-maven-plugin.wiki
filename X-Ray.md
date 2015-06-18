@@ -1,6 +1,6 @@
 ##How EasyPack Maven plugin works
 
-EasyPack uses the [default build life cycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Lifecycle_Reference) provided by Maven. No new phase is introduced, so any existing project that needs to use any of the new packaging, only needs to change the value on that property. The difference with packaging like jar and war, is that four Mojos are executed. 
+EasyPack uses the [default build life cycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Lifecycle_Reference) provided by Maven. No new phase is introduced, so any existing project that needs to use any of the provided packaging, only needs to change the value on that property. The difference with any standard packaging like jar and war, is that four Mojos are executed. 
 
 In phase _pre-package_ three Mojos are executed: 
 
@@ -21,4 +21,4 @@ When packaging with EasyPack, a jar with the project sources is created and used
 
 ###The start script
 
-The start script, for any platform, can be executed from any path, as it performs a 'cd' operation to position in the application root folder. Any relative access to the file system from the application, will be at this path. 
+The start script, for any platform, can be executed from any path, as it performs a 'cd' operation to position in the application root folder. Any relative access to the file system, from the application, will be at this path. 
