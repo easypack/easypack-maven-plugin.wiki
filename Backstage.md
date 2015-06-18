@@ -1,0 +1,1 @@
+##What EasyPack Maven plugin does behind the scenes
