@@ -45,7 +45,6 @@ If the project has a bin folder under src/main/resources, all its content will b
 
 ### Configuration
 
-
 Property  | Value
 ------------- | -------------
 opts          | Java Virtual Machine options (-Xmx, -Xms, etc,) and System properties (specified with -D) included in the start srcript. 
