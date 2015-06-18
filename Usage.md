@@ -27,7 +27,7 @@ The packaged application has the following layout:
 
 ### The main class
 
-By default, the plugin configures the application for using  ${project.groupId}.start.Start as the main class. If that class exists, then the start script can be executed and the application will start. Otherwise, the main class must be explicitly configured (see Configuration section)
+By default, the plugin configures the application for using  _${project.groupId}.start.Start_ as the main class. If that class exists, then the start script can be executed and the application will start. Otherwise, the main class must be explicitly configured (see Configuration section)
 
 ### The start script
 
