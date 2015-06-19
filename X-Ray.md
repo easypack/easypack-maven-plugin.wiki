@@ -6,7 +6,7 @@ In phase _pre-package_ three goals are executed:
 
 * _com.github.easypack:easypack-maven-plugin:libs_: creates the project's jar and copies all dependecies. 
 * _com.github.easypack:easypack-maven-plugin:scripts_: creates the start scripts.
-* _com.github.easypack:easypack-maven-plugin:copy_: copies any resource to the bin and/or the root folder.
+* _com.github.easypack:easypack-maven-plugin:copy_: copies any resource to the bin folder.
 
 In phase _package_ one of the following goal is executed:
 
