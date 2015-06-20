@@ -1,4 +1,4 @@
-##How to use EasyPack Maven Plugin.
+##How to use EasyPack Maven Plugin
 
 As the new packaging types are not part of the Maven distribution, it is required to add a reference to the plugin in the pom file.
 
