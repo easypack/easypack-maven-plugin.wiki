@@ -80,6 +80,7 @@ Here is an XML example using all the possible properties at the same time (not r
        <start>
           <linux>src/main/resources/scripts/execute-before-start</linux>
        </start>
+       <echo>all</echo>
        <includes>
           <folder>src/main/resources/conf</folder>
           <folder>src/main/resources/docs</folder>
