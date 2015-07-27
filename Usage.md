@@ -15,7 +15,7 @@ Then, by setting the packaging to one of three jtar, jzip or jtargz the project 
 
 ### The application layout
 
-The packaged application has the following layout:
+The final artifact will have the following layout:
 
 ```
 {project.build.finalName}
