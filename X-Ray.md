@@ -1,4 +1,4 @@
-##How EasyPack Maven plugin works
+## How EasyPack Maven plugin works
 
 EasyPack uses the [default build life cycle](https://maven.apache.org/guides/introduction/introduction-to-the-lifecycle.html#Lifecycle_Reference) provided by Maven. No new phase is introduced, so any existing project that needs to use any of the provided packaging, only needs to change the value on that property. The difference with any standard packaging like jar and war, is that four goals are executed. 
 
