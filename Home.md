@@ -1,4 +1,4 @@
-##Welcome to the EasyPack Maven Plugin wiki
+## Welcome to the EasyPack Maven Plugin wiki
 
 EasyPack Maven Plugin facilitates the distribution of Java applications in **tar**, **zip** and **tar.gz** formats.
 
