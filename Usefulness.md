@@ -1,4 +1,4 @@
-##When EasyPack Maven plugin is useful
+## When EasyPack Maven plugin is useful
 
 Though it can be used for any type of Java application, there are three scenarios where fits best.
 
